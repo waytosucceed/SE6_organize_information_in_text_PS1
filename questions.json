@@ -1,0 +1,178 @@
+{
+  "heading": "Organising Information In Text",
+  "topics": [
+    {
+      "heading": "Organising Information In Text",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the topic of the following passage?<br><p style='font-size:2rem;font-weight:600'>Throughout history, transportation has shaped societies. The invention of the wheel enabled the establishment of trade routes, while ships connected continents and facilitated the spread of cultures. Railways expanded industrial economies, and aeroplanes compressed distances between nations. Recently, electric vehicles and high-speed trains promise to transform mobility again. Regardless of the method, transportation has consistently influenced the movement of people, goods, and ideas across the world.</p>"],
+    "options": [
+      { "text": "Electric vehicles and high-speed trains" },
+      { "text": "The role of transportation in shaping societies" },
+      { "text": "The invention of the wheel" },
+      { "text": "Aeroplanes compressing distances" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the scope of the following passage?<br><p style='font-size:2rem;font-weight:600'>The history of art includes many movements, but this passage focuses on modernism. Emerging in the late 19th century, modernism rejected traditional styles and emphasised experimentation. Painters like Picasso and writers like T.S. Eliot challenged conventions and created new forms of expression. While art history is vast, the discussion here is limited to the bold transformations that modernism introduced into culture.</p>"],
+    "options": [
+      { "text": "The entire history of art" },
+      { "text": "Traditional painting styles" },
+      { "text": "The modernist movement in art" },
+      { "text": "The life of Picasso" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Pick the <u>broadest idea</u> after reading the following passage.<br><p style='font-size:2rem;font-weight:600'>Climate change influences every aspect of the natural environment. Rising sea levels threaten coastal cities. Melting glaciers reduce freshwater supplies. Shifting weather patterns disrupt agriculture and create food insecurity. Species are endangered as habitats vanish. All these effects highlight the overarching reality: human actions are altering the earth’s systems in profound and dangerous ways.</p>"],
+    "options": [
+      { "text": "Rising sea levels threaten coasts" },
+      { "text": "Melting glaciers reduce freshwater" },
+      { "text": "Human actions are altering Earth’s systems" },
+      { "text": "Agriculture suffers from disrupted weather" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Read the following passage and <u>rank the ideas given below from most to least important</u>.<br><p style='font-size:2rem;font-weight:600'>Education plays a vital role in personal and national development. It prepares individuals with essential knowledge and skills. It also encourages social cooperation by promoting values of respect and tolerance. In addition, education drives economic growth by producing skilled workers. While different nations may have varied approaches, the central argument is that education remains the foundation for both individual success and collective progress.</p><u>Ideas to Rank:</u><ol style='text-align:start'><li>Education prepares individuals with knowledge.</li><li>Education drives economic growth.</li><li>Education is the foundation of personal and national development.</li><li>Education encourages social cooperation</li></ol>"],
+    "options": [
+      { "text": "3 → 1 → 4 → 2" },
+      { "text": "3 → 4 → 1 → 2" },
+      { "text": "4 → 3 → 2 → 1" },
+      { "text": "1 → 2 → 3 → 4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["<u>Identify the general idea</u> in the following passage.<br><p style='font-size:2rem;font-weight:600'>Sports influence societies beyond entertainment. Rugby builds teamwork and resilience. Football creates community identity and passion. Basketball encourages global participation through its accessibility. While rules and styles differ, all sports share the capacity to unite people, promote health, and develop discipline. The examples of individual sports highlight the larger principle that athletics shape human culture in powerful ways.</p>"],
+    "options": [
+      { "text": "Rugby builds teamwork and resilience" },
+      { "text": "Football creates community identity" },
+      { "text": "Basketball encourages global participation" },
+      { "text": "Sports influence societies beyond entertainment" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is the topic of the following passage?<br><p style='font-size:2rem;font-weight:600'>Industrialisation transformed societies in the 19th century. Factories expanded cities, created new classes of workers, and encouraged global trade. Yet, this growth also led to dangerous working conditions, urban overcrowding, and pollution. Although reforms later improved standards of living, the defining feature of the period was how industrialisation permanently altered the social and economic structures of nations.</p>"],
+    "options": [
+      { "text": "Urban overcrowding" },
+      { "text": "Industrialisation and its impact on society" },
+      { "text": "The dangers of pollution" },
+      { "text": "Reforms improving living standards" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["In the following passage, which is the least important idea?<br><p style='font-size:2rem;font-weight:600'>The internet has revolutionised how people share information. Online education platforms provide global access to learning. Businesses rely on digital marketing to reach consumers quickly. Social media fosters connections between people across continents, but it can also encourage trivial distractions. Despite these smaller issues, the main significance of the internet lies in its power to transform communication, commerce, and education on a massive scale.</p>"],
+    "options": [
+      { "text": "Online education provides global access" },
+      { "text": "Social media fosters trivial distractions" },
+      { "text": "Businesses use digital marketing" },
+      { "text": "The internet transforms communication" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Pick the broadest idea after reading the following passage.<br><p style='font-size:2rem;font-weight:600'>History records countless revolutions, each with unique causes and outcomes. The French Revolution sought liberty and equality, while the American Revolution emphasised independence from colonial rule. The Industrial Revolution, in contrast, reshaped economies and labour. Despite differences, all revolutions illustrate the common pattern of societies reaching breaking points and seeking radical change in political, social, or economic structures.</p>"],
+    "options": [
+      { "text": "The French Revolution emphasised liberty" },
+      { "text": "The American Revolution sought independence" },
+      { "text": "Revolutions bring radical social and political change" },
+      { "text": "The Industrial Revolution reshaped economies" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Read the following passage and <u>rank the ideas given below from most to least important</u>.<br><p style='font-size:2rem;font-weight:600'>Scientific discoveries change the way societies function. The discovery of electricity enabled modern technology. Advances in medicine reduced mortality rates and increased life expectancy. Developments in physics and chemistry gave rise to new industries. While each field made a unique contribution, the key argument is that science overall remains the driving force behind human progress and the transformation of daily life.</p><u>Ideas to Rank:</u><ol style='text-align:start'><li>Science is the driving force of human progress.</li><li>Electricity enabled modern technology.</li><li>Medicine reduced mortality.</li><li>Physics and chemistry created new industries.</li></ol>"],
+    "options": [
+      { "text": "1 → 2 → 3 → 4" },
+      { "text": "2 → 4 → 3 → 1" },
+      { "text": "1 → 4 → 3 → 2" },
+      { "text": "4 → 3 → 2 → 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Arrange the following ideas from broadest to narrowest.<br><p style='font-size:2rem;font-weight:600'>The universe is a vast system made of countless galaxies. Within galaxies exist billions of stars, many with their own planetary systems. On Earth, a single planet among many, ecosystems sustain life through complex interactions. At the narrowest level, individual organisms depend on these ecosystems for survival. From the universe down to living beings, ideas move from the broadest scope to the most specific.</p><u>Ideas to Arrange:</u><ol style='text-align:start'><li>Galaxies contain billions of stars</li><li>The universe is a vast system</li><li>Earth has ecosystems that sustain life</li><li>Organisms depend on ecosystems</li></ol>"],
+    "options": [
+      { "text": "2 → 1 → 4 → 3" },
+      { "text": "4 → 2 → 1 → 3" },
+      { "text": "1 → 2 → 4 → 3" },
+      { "text": "2 → 1 → 3 → 4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence with the correct word:<br><p style='font-size:2rem;font-weight:600'>Her face looked pale and unhealthy, with a distinctly ______ complexion after she had been ill for weeks.</p>"],
+    "options": [
+      { "text": "sallow" },
+      { "text": "rapture" },
+      { "text": "moor" },
+      { "text": "none of the above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["What does the word <b>rapture</b> mean?"],
+    "options": [
+      { "text": "A state of intense joy or delight" },
+      { "text": "An open, uncultivated stretch of land" },
+      { "text": "A pale or unhealthy skin tone" },
+      { "text": "A deep and gloomy forest" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Choose the correct word to complete the sentence:<br><p style='font-size:2rem;font-weight:600'>The shepherd guided his flock across the wide, windswept ______ that stretched endlessly under the grey sky.</p>"],
+    "options": [
+      { "text": "sallow" },
+      { "text": "rapture" },
+      { "text": "moor" },
+      { "text": "none of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is the meaning of the word <b>sallow</b> as used in literature?"],
+    "options": [
+      { "text": "To be overwhelmed by joy" },
+      { "text": "A dull, yellowish or unhealthy skin colour" },
+      { "text": "An isolated, barren landscape" },
+      { "text": "A gloomy or mysterious atmosphere" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the sentence with the most suitable option:<br><p style='font-size:2rem;font-weight:600'>He was filled with such overwhelming ______ when he heard the long-awaited news that he could barely speak.</p>"],
+    "options": [
+      { "text": "moor" },
+      { "text": "sallow" },
+      { "text": "rapture" },
+      { "text": "none of the above" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
